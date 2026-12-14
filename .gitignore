@@ -1,0 +1,50 @@
+# --- Script output: tenant IDs, admin accounts, hostnames, mail metadata ---
+# Created by Invoke-CheckPointMailFlowBypass.ps1 (default -OutputDirectory).
+CheckPointBypass/
+**/Backups/
+**/Logs/
+*.log
+MessageTrace_*.csv
+CheckPointRules_Backup_*.json
+CheckPointRules_Backup_*.csv
+
+# --- Customer-specific working notes (customer name, requirements) ---
+Contesto*.md
+
+# --- Secrets and credentials ---
+.env
+.env.*
+*.pem
+*.key
+*.pfx
+*.p12
+*.cer
+*.crt
+*.secret
+*.secrets
+secrets.*
+credentials*
+*.token
+*.kdbx
+
+# --- Exchange Online / Entra auth caches ---
+*.cache
+.IdentityService/
+msal*.cache
+*.tokencache
+
+# --- Local test data and scratch ---
+tenant.json
+tenant.seed.json
+mock/
+scratchpad/
+*.tmp
+*.bak
+
+# --- OS / editor / Claude Code local files ---
+.DS_Store
+._*
+.vscode/
+.idea/
+.claude/
+CLAUDE.local.md
